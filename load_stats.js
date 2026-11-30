@@ -1,21 +1,23 @@
 //STATS
 const StatsFile = `
-Joined Forsaken - 02.07.2025 (Played one round cause friend told me to play, then left after lol. Also <a href="https://www.youtube.com/watch?v=5bo2k4DvEng">the video of it</a>)
+Joined Forsaken - 02.07.2025 (One round because friend dared me, <a href="https://www.youtube.com/watch?v=5bo2k4DvEng">video</a>)
 Started playing Forsaken - 27.09.2025
-Time Played: 49 days, 22 hours, 42 minutes and 54 seconds
-Achievements: 111/111
+Time Played: 50 days, 6 hours, 39 minutes and 24 seconds
 
-Survivor Wins: 5532
-Survivor Losses: 4768
-Objectives Completed As Survivor: 14107
+Survivor Wins: 5559
+Survivor Losses: 4802
+Objectives Completed As Survivor: 14151
 
-Killer Wins: 2680
-Killer Losses: 689
-Total Kills: 16474
+Killer Wins: 2697
+Killer Losses: 691
+Total Kills: 16563
 
-Player Points ($): 64558$
-Net Worth: 1311114$
+Player Points ($): 65740$
+Net Worth: 1317154$
 R$ Spent: 1646 R$
+
+Achievements: 111/111
+Backgrounds: 8/19
 `;
 
 //GAMEPASSES
@@ -41,31 +43,31 @@ Underground Cabin (Playlist), UndergroundCabin.png
 
 //KILLERS
 const KillerFile = `
-c00lkidd, c00lkidd.png, 270
-Slasher, Slasher.png, 300
-John Doe, JohnDoe.png, 303
+c00lkidd, c00lkidd.png, 272
+Slasher, Slasher.png, 301
+John Doe, JohnDoe.png, 304
 Noli, Noli.png, 204
-1x1x1x1, 1x1x1x1.png, 252
+1x1x1x1, 1x1x1x1.png, 254
 Guest 666, Guest666.png, 196
-Nosferatu, Nosferatu.png, 228
+Nosferatu, Nosferatu.png, 230
 Azure, Azure.png, 131
 Stalker, Stalker.png, null
 `;
 
 //SURVIVORS
 const SurvivorFile = `
-Elliot, Elliot.png, 144
-Noob, Noob.png, 251
+Elliot, Elliot.png, 145
+Noob, Noob.png, 252
 Shedletsky, Shedletsky.png, 166
 Jane Doe, JaneDoe.png, 129
-007n7, 007n7.png, 158
-Builderman, Builderman.png, 123
+007n7, 007n7.png, 159
+Builderman, Builderman.png, 124
 Guest 1337, Guest1337.png, 154
-Two Time, TwoTime.png, 439
-Dusekkar, Dusekkar.png, 157
-Taph, Taph.png, 227
+Two Time, TwoTime.png, 441
+Dusekkar, Dusekkar.png, 158
+Taph, Taph.png, 228
 Helperbot, Helperbot.png, 101
-Veeronica, Veeronica.png, 214
+Veeronica, Veeronica.png, 215
 Chance, Chance.png, 117
 Ringmaster, Ringmaster.png, null
 `;
