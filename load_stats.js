@@ -2,18 +2,18 @@
 const StatsFile = `
 Joined Forsaken - 02.07.2025 (One round because friend dared me, <a href="https://www.youtube.com/watch?v=5bo2k4DvEng">video</a>)
 Started playing Forsaken - 27.09.2025
-Time Played: 50 days, 16 hours, 40 minutes and 56 seconds
+Time Played: 50 days, 20 hours, 28 minutes and 44 seconds
 
-Survivor Wins: 5590
-Survivor Losses: 4845
-Objectives Completed As Survivor: 14191
+Survivor Wins: 5601
+Survivor Losses: 4861
+Objectives Completed As Survivor: 14208
 
-Killer Wins: 2716
+Killer Wins: 2724
 Killer Losses: 696
-Total Kills: 16684
+Total Kills: 16721
 
-Player Points ($): 73320$
-Net Worth: 1324743$
+Player Points ($): 75794$
+Net Worth: 1327208$
 R$ Spent: 1646 R$
 
 Achievements: 111/111
@@ -47,10 +47,10 @@ c00lkidd, c00lkidd.png, 273
 Slasher, Slasher.png, 302
 John Doe, JohnDoe.png, 305
 Noli, Noli.png, 204
-1x1x1x1, 1x1x1x1.png, 256
+1x1x1x1, 1x1x1x1.png, 257
 Guest 666, Guest666.png, 196
-Nosferatu, Nosferatu.png, 232
-Azure, Azure.png, 134
+Nosferatu, Nosferatu.png, 233
+Azure, Azure.png, 136
 Stalker, Stalker.png, null
 `;
 
@@ -61,10 +61,10 @@ Noob, Noob.png, 252
 Shedletsky, Shedletsky.png, 169
 Jane Doe, JaneDoe.png, 130
 007n7, 007n7.png, 159
-Builderman, Builderman.png, 124
+Builderman, Builderman.png, 125
 Guest 1337, Guest1337.png, 155
-Two Time, TwoTime.png, 442
-Dusekkar, Dusekkar.png, 160
+Two Time, TwoTime.png, 443
+Dusekkar, Dusekkar.png, 161
 Taph, Taph.png, 229
 Helperbot, Helperbot.png, 102
 Veeronica, Veeronica.png, 215
