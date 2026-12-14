@@ -2,22 +2,22 @@
 const StatsFile = `
 Joined Forsaken - 02.07.2025 (One round because friend dared me, <a href="https://www.youtube.com/watch?v=5bo2k4DvEng">video</a>)
 Started playing Forsaken - 27.09.2025
-Time Played: 50 days, 20 hours, 28 minutes and 44 seconds
+Time Played: 51 days, 7 hours, 46 minutes and 21 seconds
 
-Survivor Wins: 5601
-Survivor Losses: 4861
-Objectives Completed As Survivor: 14208
+Survivor Wins: 5627
+Survivor Losses: 4919
+Objectives Completed As Survivor: 14270
 
-Killer Wins: 2724
-Killer Losses: 696
-Total Kills: 16721
+Killer Wins: 2746
+Killer Losses: 701
+Total Kills: 16857
 
-Player Points ($): 75794$
-Net Worth: 1327208$
+Player Points ($): 67713$
+Net Worth: 1335527$
 R$ Spent: 1646 R$
 
 Achievements: 111/111
-Backgrounds: 17/19
+Backgrounds: 18/20
 `;
 
 //GAMEPASSES
@@ -43,13 +43,13 @@ Underground Cabin (Playlist), UndergroundCabin.png
 
 //KILLERS
 const KillerFile = `
-c00lkidd, c00lkidd.png, 273
-Slasher, Slasher.png, 302
-John Doe, JohnDoe.png, 305
-Noli, Noli.png, 204
+c00lkidd, c00lkidd.png, 275
+Slasher, Slasher.png, 303
+John Doe, JohnDoe.png, 306
+Noli, Noli.png, 207
 1x1x1x1, 1x1x1x1.png, 257
 Guest 666, Guest666.png, 196
-Nosferatu, Nosferatu.png, 233
+Nosferatu, Nosferatu.png, 240
 Azure, Azure.png, 136
 Stalker, Stalker.png, null
 `;
@@ -57,18 +57,18 @@ Stalker, Stalker.png, null
 //SURVIVORS
 const SurvivorFile = `
 Elliot, Elliot.png, 146
-Noob, Noob.png, 252
-Shedletsky, Shedletsky.png, 169
-Jane Doe, JaneDoe.png, 130
-007n7, 007n7.png, 159
+Noob, Noob.png, 260
+Shedletsky, Shedletsky.png, 170
+Jane Doe, JaneDoe.png, 131
+007n7, 007n7.png, 161
 Builderman, Builderman.png, 125
-Guest 1337, Guest1337.png, 155
+Guest 1337, Guest1337.png, 157
 Two Time, TwoTime.png, 443
 Dusekkar, Dusekkar.png, 161
 Taph, Taph.png, 229
-Helperbot, Helperbot.png, 102
+Helperbot, Helperbot.png, 104
 Veeronica, Veeronica.png, 215
-Chance, Chance.png, 118
+Chance, Chance.png, 119
 Ringmaster, Ringmaster.png, null
 `;
 
