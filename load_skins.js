@@ -37,7 +37,7 @@ const SkinList = {
         Tree Cutter, 3, true
         Zombieletsky, 3, true
         Angel of Death, 3, true
-        Smashing Pumpkins, 3, true
+        Smashing Pumpkins, 1, true
         Universe Hero, 3, true
         The Guy, 3, true
         Buster, 3, true
@@ -93,6 +93,9 @@ const SkinList = {
         Golden, 1, true
         Darkhearted, 5, true
         Elf Warrior, 3, true
+        Menace, 3, true
+        New Year's, 5, true
+        Cymbal Player, 5, true
     `,
     "Elliot":`
         Milestone IV, 8, true
@@ -173,7 +176,7 @@ const SkinList = {
         Ellis, 1, true
         Bobby, 4, true
         Poison Cake, 3, true
-        Snowcone, 3, false
+        Snowcone, 3, true
     `,
     "Noob":`
         Milestone IV, 8, true
@@ -237,13 +240,15 @@ const SkinList = {
         Shallow End, 1, true
         Calico, 1, true
         FUDZ, 1, true
-        Zombie, 3, true
+        Zombie, 1, true
         Rook, 1, true
         Z0mb, 3, true
         Sugar Paw, 3, true
         Pilgrim, 1, true
         Snowed, 3, true
-        Gingerblox, 3, false
+        Cookie, 3, true
+        Giftpile, 5, true
+        New Year's, 5, true
     `,
     "Jane Doe":`
         Milestone IV, 8, true
@@ -282,7 +287,9 @@ const SkinList = {
         Some Girl, 1, true
         Nurse, 3, true
         MERRI, 1, true
-        Wreath Warrior, 3, false
+        Wreath Warrior, 3, true
+        Crystal Conjurer, 3, true
+        Drowned, 5, true
     `,
     "Builderman":`
         Milestone IV, 8, true
@@ -343,10 +350,13 @@ const SkinList = {
         Y2K, 1, true
         Architect, 3, true
         Failed Experiment, 3, true
-        Hammerhead, 3, true
+        Hammerhead, 1, true
         Mr. Builder, 1, true
         Cat Maniac, 1, true
-        Conductor, 3, false
+        Conductor, 3, true
+        New Year's, 5, true
+        Anniversary, 3, true
+        Santa, 3, true
     `,
     "007n7":`
         Milestone IV, 8, true
@@ -401,6 +411,7 @@ const SkinList = {
         Comic, 1, true
         Lampshade Head, 3, true
         Error 404, 4, true
+        New Year's, 5, true
     `,
     "Two Time":`
         Nightshade, 8, true
@@ -459,6 +470,8 @@ const SkinList = {
         Ghoul, 1, true
         Invicta, 1, true
         Tea Time, 3, true
+        Fragile, 5, true
+        Anniversary, 3, true
     `,
     "Guest 1337":`
         Milestone IV, 8, true
@@ -538,9 +551,11 @@ const SkinList = {
         Sorcerer, 1, true
         Golden, 1, true
         Flander Fields, 3, true
-        Goalie, 3, true
+        Goalie, 1, true
         Quarterback, 5, true
-        Kenny, 3, false
+        Kenny, 3, true
+        Nuclear Sacrifice, 5, true
+        New Year's, 5, true
     `,
     "Taph":`
         Milestone IV, 8, true
@@ -590,10 +605,11 @@ const SkinList = {
         Plush, 1, true
         ZeekytheHBomb, 1, true
         Silken, 3, true
-        ALl Hallows, 3, true
+        All Hallows, 3, true
         Alchemist, 3, true
         Golden, 1, false
-        Holiday Spice, 3, false
+        Holiday Spice, 3, true
+        Arctic Prowler, 5, true
     `,
     "Dusekkar":`
         Milestone IV, 8, true
@@ -663,6 +679,7 @@ const SkinList = {
         Shedletsekkar, 5, true
         DIY, 1, true
         Snowglobe, 3, true
+        Sacrimony, 3, true
     `,
     "Helperbot":`
         Milestone IV, 8, true
@@ -700,7 +717,10 @@ const SkinList = {
         Angry Robot, 1, true
         Blingbot, 5, true
         Toy Factory, 3, true
-        Mothbot, 3, false
+        Mothbot, 3, true
+        Lexxiebot, 3, true
+        Anniversary, 3, true
+        Santa, 5, true
     `,
     "Veeronica":`
         Milestone IV, 8, true
@@ -748,7 +768,9 @@ const SkinList = {
         Widow, 3, true
         Cold Turkey, 5, true
         Baveesta, 1, true
-        Snowdrop, 3, false
+        Snowdrop, 3, true
+        Anniversary, 3, true
+        Rudolph, 3, true
     `,
     "Chance":`
         Fool, 8, true
@@ -828,7 +850,9 @@ const SkinList = {
         Red Grind Hunter, 3, true
         Beckoning Cat, 1, true
         Miser, 1, true
-        Tundra Queen, 3, false
+        Tundra Queen, 3, true
+        Alea, 1, true
+        Venture, 1, true
     `,
     "Ringmaster":`
         ?, 1, false
@@ -967,7 +991,7 @@ const SkinList = {
         Gasharpoon, 1, true
         Living Legend, 1, true
         Abberant, 1, true
-        Gingerbread, 3, false
+        Gingerbread, 3, true
     `,
     "1x1x1x1":`
         Milestone IV, 8, true
@@ -1016,7 +1040,7 @@ const SkinList = {
         Toon, 1, true
         The Pestilence, 1, true
         Diva, 1, true
-        Harbinger of the Neverending Winter, 3, false
+        Harbinger of the Neverending Winter, 3, true
         The Christmas Creep, 6, true
     `,
     "Noli":`
@@ -1081,7 +1105,7 @@ const SkinList = {
         Apollyon, 1, true
         Photoshop, 1, true
         Unthankful, 5, true
-        Rudolf, 3, false
+        Rudolf, 3, true
     `,
     "Nosferatu":`
         Milestone IV, 8, true
@@ -1105,7 +1129,7 @@ const SkinList = {
         Necrodancer, 1, true
         Captain Universe, 1, true
         Ghost, 1, true
-        Aurora, 3, false
+        Aurora, 3, true
     `,
     "Azure":`
         Milestone IV, 8, true
@@ -1138,10 +1162,28 @@ const SkinList = {
         FunnyBrushez, 1, true
         First Born, 1, true
         Deceiver, 1, true
-        Cold Hearted, 3, false
+        Cold Hearted, 3, true
     `,
     "Stalker":`
-        ?, 1, false
+        Milestone IV, 8, false
+        Milestone III, 8, true
+        Milestone II, 8, true
+        Milestone I, 8, true
+        mr doombringer, 3, true
+        The Hero of Ban Land, 1, true
+        Espionage, 1, true
+        Cursed Treasure, 1, true
+        Spore, 1, true
+        Cake Monster, 1, true
+        Alien, 1, true
+        Rôdeur, 1, true
+        Stocker, 1, true
+        Arachno, 1, true
+        Stalker Chan, 1, true
+        LUL, 1, true
+        Dummy, 1, true
+        Space, 1, true
+        The Experiment, 1, true
     `
 };
 
