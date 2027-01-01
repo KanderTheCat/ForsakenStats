@@ -2,22 +2,22 @@
 const StatsFile = `
 Joined Forsaken - 02.07.2025 (One round because friend dared me, <a href="https://www.youtube.com/watch?v=5bo2k4DvEng">video</a>)
 Started playing Forsaken - 27.09.2025
-Time Played: 51 days, 7 hours, 46 minutes and 21 seconds
+Time Played: 52 days, 23 hours, 4 minutes and 38 seconds
 
-Survivor Wins: 5627
-Survivor Losses: 4919
-Objectives Completed As Survivor: 14270
+Survivor Wins: 5781
+Survivor Losses: 5075
+Objectives Completed As Survivor: 14487
 
-Killer Wins: 2746
-Killer Losses: 701
-Total Kills: 16857
+Killer Wins: 2820
+Killer Losses: 718
+Total Kills: 17307
 
-Player Points ($): 67713$
-Net Worth: 1335527$
-R$ Spent: 1646 R$
+Player Points ($): 75228$
+Net Worth: 1366749$
+R$ Spent: 2644 R$
 
-Achievements: 111/111
-Backgrounds: 18/20
+Achievements: 111/112
+Backgrounds: 25/25
 `;
 
 //GAMEPASSES
@@ -30,11 +30,14 @@ Skin Pack #3, SkinPack3.png
 Skin Pack #4, SkinPack4.png
 Thanksgiving Bundle, ThanksgivingBundle.png
 Black Friday Bundle, BlackFridayBundle.png
+Christmas 2026 Pack, Christmas2026Pack.png
+New Years 2026 Pack, NewYears2026Pack.png
 Emote Pack #1, EmotePack1.png
 Emote Pack #2, EmotePack2.png
 Emote Pack #3, EmotePack3.png
 Viral Emote Pack #1, ViralEmotePack1.png
 Halloween Music Emote Pack, HalloweenMusicEmotePack.png
+Viral Emote Pack #3, ViralEmotePack3.png
 Forsaken Boombox, ForsakenBoombox.png
 Golden Curse (Boombox), GoldenCurse.png
 Spectre (Boombox), Spectre.png
@@ -43,30 +46,30 @@ Underground Cabin (Playlist), UndergroundCabin.png
 
 //KILLERS
 const KillerFile = `
-c00lkidd, c00lkidd.png, 275
-Slasher, Slasher.png, 303
-John Doe, JohnDoe.png, 306
-Noli, Noli.png, 207
-1x1x1x1, 1x1x1x1.png, 257
-Guest 666, Guest666.png, 196
-Nosferatu, Nosferatu.png, 240
-Azure, Azure.png, 136
-Stalker, Stalker.png, null
+c00lkidd, c00lkidd.png, 276
+Slasher, Slasher.png, 305
+John Doe, JohnDoe.png, 308
+Noli, Noli.png, 208
+1x1x1x1, 1x1x1x1.png, 258
+Guest 666, Guest666.png, 200
+Nosferatu, Nosferatu.png, 243
+Azure, Azure.png, 139
+Stalker, Stalker.png, 84
 `;
 
 //SURVIVORS
 const SurvivorFile = `
-Elliot, Elliot.png, 146
-Noob, Noob.png, 260
-Shedletsky, Shedletsky.png, 170
-Jane Doe, JaneDoe.png, 131
-007n7, 007n7.png, 161
-Builderman, Builderman.png, 125
-Guest 1337, Guest1337.png, 157
-Two Time, TwoTime.png, 443
-Dusekkar, Dusekkar.png, 161
-Taph, Taph.png, 229
-Helperbot, Helperbot.png, 104
+Elliot, Elliot.png, 147
+Noob, Noob.png, 269
+Shedletsky, Shedletsky.png, 172
+Jane Doe, JaneDoe.png, 132
+007n7, 007n7.png, 162
+Builderman, Builderman.png, 126
+Guest 1337, Guest1337.png, 158
+Two Time, TwoTime.png, 447
+Dusekkar, Dusekkar.png, 163
+Taph, Taph.png, 245
+Helperbot, Helperbot.png, 105
 Veeronica, Veeronica.png, 215
 Chance, Chance.png, 119
 Ringmaster, Ringmaster.png, null
