@@ -31,7 +31,7 @@ Skin Pack #4, SkinPack4.png
 Thanksgiving Bundle, ThanksgivingBundle.png
 Black Friday Bundle, BlackFridayBundle.png
 Christmas 2026 Pack, Christmas2026Pack.png
-New Years Pack 2026, NewYears2026Pack.png
+New Years Pack 2026, NewYearsPack2026.png
 Emote Pack #1, EmotePack1.png
 Emote Pack #2, EmotePack2.png
 Emote Pack #3, EmotePack3.png
