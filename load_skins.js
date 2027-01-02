@@ -409,7 +409,7 @@ const SkinList = {
         Scripter, 1, true
         Fishbowl, 1, true
         Comic, 1, true
-        Lampshade Head, 3, true
+        Lampshade Head, 1, true
         Error 404, 4, true
         New Year's, 5, true
     `,
@@ -908,7 +908,7 @@ const SkinList = {
         Horsemann, 3, true
         The Shape, 3, true
         Captain Zombie, 3, true
-        Zombie, 3, true
+        Zombie, 1, true
         Captain Gourd, 3, true
         The Easter Marauder, 3, true
         XD, 3, true
